@@ -1,0 +1,75 @@
+.projectsList {
+    width: 270px;
+    height: 350px;
+    border: 1px solid #2631d2;
+    border-radius: 5px;
+    background: linear-gradient(to right, #07081d, #0c0e2e);
+    /* margin-left: 90px; */
+
+}
+
+.projectsList video {
+    width: 250px;
+    margin: 5px;
+    margin-top: 3px;
+    border-radius: 5px;
+    height: auto;
+    object-fit: cover; 
+}
+
+.projectsList .app {
+    color: #ffffff;
+    font-size: 22px;
+    margin-left: 10px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.projectsList .about-app {
+    color: #bcc3be;
+    margin-left: 10px;
+    margin-top: 5px;
+    width: 90%;
+    font-size: 14px;
+}
+
+.projectsList button {
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.projectsList .view {
+    border: none;
+    outline: none;
+    width: 80px;
+    height: 25px;
+    background: #6dff70;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 540;
+    cursor: pointer;
+    position: sticky;
+}
+
+.projectsList .view:hover {
+    background: #06ed15;
+    border: 1.5px solid #dfe2df ;
+}
+.projectsList .code{
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid #2631d2
+}
+.projectsList .code:hover{
+    background: #ffffff;
+    color: #000000;
+    border: 1px solid #2631d2
+}
+
+
+@media (max-width: 480px){
+    .projectsList{
+        max-width: 100%;
+        height: 375px;
+    }
+}
